@@ -239,9 +239,9 @@ resource "aws_vpc_security_group_ingress_rule" "backend_alb_bastion" {
   security_group_id = local.backend_alb_sg_id # destination, where you are creating the rule
 
   referenced_security_group_id = local.bastion_sg_id # source, where is traffic coming from
-  from_port   = 22
+  from_port   = 80
   ip_protocol = "tcp"
-  to_port     = 22
+  to_port     = 80
 }
 
 resource "aws_vpc_security_group_ingress_rule" "backend_alb_vpn" {
