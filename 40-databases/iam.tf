@@ -105,4 +105,4 @@ resource "aws_iam_role_policy_attachment" "rabbitmq" {
 resource "aws_iam_instance_profile" "rabbitmq" {
   name = "${var.project}-${var.environment}-rabbitmq"
   role = aws_iam_role.rabbitmq.name
-}
+}  
