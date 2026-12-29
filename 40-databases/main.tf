@@ -13,7 +13,7 @@ resource "aws_instance" "mongodb" {
   )
 }
 
-resource "terraform_data" "bootstrap" {
+resource "terraform_data" "mongodb_bootstrap" {
   triggers_replace = [
     aws_instance.mongodb.id
   ]
@@ -51,7 +51,7 @@ resource "aws_instance" "redis" {
   )
 }
 
-resource "terraform_data" "bootstrap" {
+resource "terraform_data" "redis_bootstrap" {
   triggers_replace = [
     aws_instance.redis.id
   ]
@@ -89,7 +89,7 @@ resource "aws_instance" "mysql" {
   )
 }
 
-resource "terraform_data" "bootstrap" {
+resource "terraform_data" "mysql_bootstrap" {
   triggers_replace = [
     aws_instance.mysql.id
   ]
@@ -128,7 +128,7 @@ resource "aws_instance" "rabbitmq" {
   )
 }
 
-resource "terraform_data" "rabbitmq" {
+resource "terraform_data" "rabbitm_bootstrap" {
   triggers_replace = [
     aws_instance.rabbitmq.id
   ]

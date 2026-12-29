@@ -1,0 +1,15 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": [
+        "ssm:GetParameter"
+      ],
+      "Resource": [
+        "arn:aws:ssm:us-east-1:${account_id}:parameter/${project}/${environment}/shipping_db_user",
+        "arn:aws:ssm:us-east-1:${account_id}:parameter/${project}/${environment}/shipping_db_password"
+      ]
+    }
+  ]
+}
